@@ -1,0 +1,22 @@
+{
+  "mcpServers": {
+    "claims_db": {
+      "command": "python",
+      "args": [
+        "mcp_servers/claims_mcp.py"
+      ],
+      "env": {
+        "CLINIQ_MCP_USER": "reviewer_gold"
+      }
+    },
+    "policy_docs": {
+      "command": "python",
+      "args": [
+        "mcp_servers/policy_mcp.py"
+      ],
+      "env": {
+        "CLINIQ_MCP_USER": "reviewer_gold"
+      }
+    }
+  }
+}

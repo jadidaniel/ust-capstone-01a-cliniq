@@ -1,0 +1,6 @@
+.env
+.venv
+var
+_to_delete
+__pycache__
+.git

@@ -1,0 +1,24 @@
+# Demo stack. Not hardened for real patient data: no TLS, no real identity provider.
+services:
+  ollama:
+    image: ollama/ollama
+    volumes: [ollama:/root/.ollama]
+  api:
+    build: .
+    env_file: .env
+    environment: {OLLAMA_URL: "http://ollama:11434/api/chat"}
+    volumes: [var:/app/var]
+    read_only: true
+    tmpfs: [/tmp]
+    cap_drop: [ALL]
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request;urllib.request.urlopen('http://127.0.0.1:8000/healthz')"]
+      interval: 10s
+      retries: 12
+  ui:
+    build: .
+    command: ["streamlit", "run", "ui/app.py", "--server.address", "0.0.0.0"]
+    environment: {CLINIQ_API: "http://api:8000", HOME: /tmp}
+    ports: ["127.0.0.1:8501:8501"]
+    depends_on: {api: {condition: service_healthy}}
+volumes: {ollama: {}, var: {}}
