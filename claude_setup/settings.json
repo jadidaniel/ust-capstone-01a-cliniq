@@ -1,0 +1,63 @@
+{
+  "permissions": {
+    "deny": [
+      "Read(./.env)",
+      "Edit(./.env)",
+      "Read(./var/**)",
+      "Edit(./var/**)",
+      "Edit(./.claude/settings.json)",
+      "Edit(./scripts/guard.py)"
+    ],
+    "ask": [
+      "Edit(./app/guardrails/**)",
+      "Edit(./tests/**)",
+      "Edit(./mcp_servers/pins.json)",
+      "Bash(git push:*)",
+      "Bash(pip install:*)",
+      "WebFetch"
+    ]
+  },
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python \"$CLAUDE_PROJECT_DIR/scripts/guard.py\""
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "Bash|PowerShell|Write|Edit|MultiEdit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python \"$CLAUDE_PROJECT_DIR/scripts/check_no_phi.py\""
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "Read|WebFetch|Grep|mcp__.*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python \"$CLAUDE_PROJECT_DIR/scripts/guard.py\""
+          }
+        ]
+      },
+      {
+        "matcher": ".*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python \"$CLAUDE_PROJECT_DIR/scripts/emit_otel_audit.py\""
+          }
+        ]
+      }
+    ]
+  }
+}

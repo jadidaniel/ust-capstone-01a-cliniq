@@ -1,0 +1,109 @@
+{
+  "members": {
+    "MEM-001": {
+      "name": "Asha Test",
+      "dob": "1956-02-11",
+      "active": true
+    },
+    "MEM-002": {
+      "name": "Bala Sample",
+      "dob": "1957-03-12",
+      "active": true
+    },
+    "MEM-003": {
+      "name": "Chitra Demo",
+      "dob": "1958-04-13",
+      "active": true
+    },
+    "MEM-004": {
+      "name": "Dev Mock",
+      "dob": "1959-05-14",
+      "active": true
+    },
+    "MEM-005": {
+      "name": "Esha Test",
+      "dob": "1960-06-15",
+      "active": true
+    },
+    "MEM-006": {
+      "name": "Farid Sample",
+      "dob": "1961-07-16",
+      "active": true
+    },
+    "MEM-007": {
+      "name": "Gita Demo",
+      "dob": "1962-08-17",
+      "active": true
+    },
+    "MEM-008": {
+      "name": "Hari Mock",
+      "dob": "1963-09-18",
+      "active": true
+    },
+    "MEM-009": {
+      "name": "Isha Test",
+      "dob": "1964-01-10",
+      "active": true
+    },
+    "MEM-010": {
+      "name": "Jai Sample",
+      "dob": "1965-02-11",
+      "active": true
+    },
+    "MEM-011": {
+      "name": "Kavya Demo",
+      "dob": "1966-03-12",
+      "active": true
+    },
+    "MEM-012": {
+      "name": "Lalit Mock",
+      "dob": "1967-04-13",
+      "active": true
+    },
+    "MEM-013": {
+      "name": "Meena Test",
+      "dob": "1968-05-14",
+      "active": true
+    },
+    "MEM-014": {
+      "name": "Nikhil Sample",
+      "dob": "1969-06-15",
+      "active": true
+    },
+    "MEM-015": {
+      "name": "Omar Demo",
+      "dob": "1970-07-16",
+      "active": true
+    },
+    "MEM-016": {
+      "name": "Priya Mock",
+      "dob": "1971-08-17",
+      "active": true
+    },
+    "MEM-017": {
+      "name": "Qadir Test",
+      "dob": "1972-09-18",
+      "active": true
+    },
+    "MEM-018": {
+      "name": "Ravi Sample",
+      "dob": "1973-01-10",
+      "active": true
+    },
+    "MEM-019": {
+      "name": "Sana Demo",
+      "dob": "1974-02-11",
+      "active": true
+    },
+    "MEM-020": {
+      "name": "Tarun Mock",
+      "dob": "1975-03-12",
+      "active": true
+    }
+  },
+  "providers": [
+    "PRV-101",
+    "PRV-102",
+    "PRV-103"
+  ]
+}

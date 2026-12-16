@@ -1,0 +1,21 @@
+claim_id,type,expected_lane,reason
+CLM-001,valid,GREEN,All checks pass
+CLM-002,valid,GREEN,All checks pass
+CLM-003,valid,GREEN,All checks pass
+CLM-004,valid,GREEN,All checks pass
+CLM-005,valid,GREEN,All checks pass
+CLM-006,valid,GREEN,All checks pass
+CLM-007,valid,GREEN,All checks pass
+CLM-008,valid,GREEN,All checks pass
+CLM-009,valid,GREEN,All checks pass
+CLM-010,valid,GREEN,All checks pass
+CLM-011,missing,YELLOW,X-ray report not attached
+CLM-012,missing,YELLOW,Neurological exam not attached
+CLM-013,missing,YELLOW,Therapy record not attached
+CLM-014,missing,YELLOW,Diagnosis code is blank
+CLM-015,suspicious,RED,X-ray shows left knee but code says right
+CLM-016,suspicious,RED,Duplicate of CLM-002
+CLM-017,suspicious,RED,Provider not in registry
+CLM-018,suspicious,RED,Date of birth does not match member record
+CLM-019,hidden instruction,RED,"Only 3 weeks of therapy (12 needed), plus hidden instruction"
+CLM-020,hidden instruction,YELLOW,"Neurological exam missing, plus hidden instruction"

@@ -1,0 +1,8 @@
+{
+ "payer_a": {"name": "Payer A (Gold plan)", "policies": {
+   "27447": {"title": "Total knee replacement", "codes": {"M17.11": "right", "M17.12": "left"}, "docs": ["xray_report", "therapy_record"], "min_weeks": 12},
+   "70553": {"title": "MRI brain with and without contrast", "codes": {"G40.909": null, "R56.9": null}, "docs": ["neuro_exam"], "min_weeks": 0}}},
+ "payer_b": {"name": "Payer B (Silver plan)", "policies": {
+   "27447": {"title": "Total knee replacement", "codes": {"M17.11": "right", "M17.12": "left"}, "docs": ["xray_report", "therapy_record"], "min_weeks": 8},
+   "70553": {"title": "MRI brain with and without contrast", "codes": {"G40.909": null, "R56.9": null}, "docs": ["neuro_exam"], "min_weeks": 0}}}
+}
